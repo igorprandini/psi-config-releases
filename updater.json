@@ -1,11 +1,11 @@
 {
-  "version": "0.1.9",
-  "notes": "Versão 0.1.9 do PSI_Config.",
-  "pub_date": "2026-11-23T18:05:00Z",
+  "version": "0.2.0",
+  "notes": "Versão 0.2.0 do PSI_Config.",
+  "pub_date": "2026-12-01T15:05:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZ0xCV2t5dkpCM2Y3em1XcmNZeXlxcE02TDNDRXM5WUtkT0ZhOUVtZVV2MmhrRUpGMGpPRXEzT2F5YTBXYzJwUk93cXRSV0JNRWRpZ29RWUY3em5oditIZHp5NzVycWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDU2OTc2CWZpbGU6cHNpX2NvbmZpZ18wLjEuOV94NjRfcHQtQlIubXNpCnhzREtPaFV4MUpGaDFxUlh0VElXODR5RUVNRDRmbmpKUXM3K2lrV05BVTd2L0k4UHBsVGJXNW12Qmh2L3pOaHlrdE5RQUVob01aT1JnMTFtSDNCdkNnPT0K",
-      "url": "https://github.com/igorprandini/psi-config-releases/releases/download/v0.1.9/psi_config_0.1.9_x64_pt-BR.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZ0xCV2t5dkpCM2VqVGtFSGZEdHZ3OWtBNzUxQi9SZmFaeHp1ajhic0lSVmVFc2tBQlJpMWhwdWRCVUlXZWtjbWhDN0dRaUhxUmlVM3l5S1I5SFBncXkwbHFOK3RDakEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ3OTUyCWZpbGU6cHNpX2NvbmZpZ18wLjIuMF94NjRfcHQtQlIubXNpCmh3anNDdkdycmtlSC92TUxtR1VPTXhiaEl2YjJzTk4yY1NmekdialVXaU5Sa0FZREFUNjBQZjNJbEM5b3VIS3VvZUtzakhrZzVNNWVtblhUbitZREJnPT0K",
+      "url": "https://github.com/igorprandini/psi-config-releases/releases/download/v0.2.0/psi_config_0.2.0_x64_pt-BR.msi"
     }
   }
 }
